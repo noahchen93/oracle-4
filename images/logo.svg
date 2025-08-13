@@ -1,0 +1,31 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans SC', sans-serif">
+  <!-- Background Layers -->
+  <circle cx="100" cy="100" r="95" fill="#1C1C1C"/> <!-- Dark Black outer ring -->
+  <circle cx="100" cy="100" r="90" fill="#CD0000" /> <!-- China Red main circle -->
+  <circle cx="100" cy="100" r="85" fill="#FFD700" /> <!-- Gold inner circle -->
+
+  <!-- Football Pattern - White with Dark Black lines -->
+  <circle cx="100" cy="100" r="70" fill="#FFFFFF" stroke="#1C1C1C" stroke-width="1.5" />
+  <!-- Hexagons and Pentagons for soccer ball illusion -->
+  <path d="M100 30 L85.35 42.5 L85.35 57.5 L100 70 L114.65 57.5 L114.65 42.5Z" fill="#1C1C1C" />
+  <path d="M100 170 L114.65 157.5 L114.65 142.5 L100 130 L85.35 142.5 L85.35 157.5Z" fill="#1C1C1C" />
+  <path d="M57.5 42.35 L70 30 L70 100 L42.5 85.35Z" transform="rotate(60 100 100)" fill="#1C1C1C" />
+  <path d="M142.5 42.35 L130 30 L130 100 L157.5 85.35Z" transform="rotate(-60 100 100)" fill="#1C1C1C" />
+  <path d="M57.5 157.65 L42.5 114.65 L70 100 L70 170Z" transform="rotate(-60 100 100)" fill="#1C1C1C" />
+  <path d="M142.5 157.65 L157.5 114.65 L130 100 L130 170Z" transform="rotate(60 100 100)" fill="#1C1C1C" />
+
+  <!-- Central Star - China Red -->
+  <path d="M100 50 L105.88 62.36 L120.71 62.36 L109.42 70.21 L114.29 82.64 L100 75.79 L85.71 82.64 L90.58 70.21 L79.29 62.36 L94.12 62.36Z" fill="#CD0000" stroke="#A67B5B" stroke-width="1"/>
+
+  <!-- Shang Dynasty Inspired Border Pattern (Simplified Cloud/Thunder Pattern - 云雷纹) -->
+  <!-- Using bronze color for the pattern lines -->
+  <defs>
+    <pattern id="shangBorderPattern" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M0 10 C5 0, 15 0, 20 10 C15 20, 5 20, 0 10 Z M10 0 C15 5, 15 15, 10 20 C5 15, 5 5, 10 0Z" stroke="#A67B5B" stroke-width="1.5" fill="none"/>
+    </pattern>
+  </defs>
+  <circle cx="100" cy="100" r="77.5" stroke="url(#shangBorderPattern)" stroke-width="5" fill="none" />
+  
+  <!-- Text: "逐梦冠军" - Gold color, placed carefully -->
+  <text x="100" y="165" font-family="'Noto Sans SC', sans-serif" font-size="18" text-anchor="middle" fill="#FFD700" font-weight="bold" stroke="#1C1C1C" stroke-width="0.5">逐梦冠军</text>
+</svg>

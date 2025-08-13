@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="逐梦冠军：中国足球世界之巅 - 官方网站，见证中国国家男子足球队首次夺得世界杯冠军的辉煌历程与荣耀时刻。">
+  <meta name="keywords" content="中国足球, 世界杯冠军, 国家队, 足球历史, 冠军之路, 体育荣耀">
+  <title>逐梦冠军：中国足球世界之巅</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'china-red': '#CD0000',
+            'gold': '#FFD700',
+            'bronze-green': '#2C5545',
+            'dark-black': '#1C1C1C',
+            'ivory-white': '#FFFFF0',
+            'bronze': '#A67B5B',
+            'jade-green': '#00A86B',
+            'turquoise': '#40E0D0',
+            'dark-bronze': '#613f32',
+          },
+           fontFamily: { 
+            sans: ['"Noto Sans SC"', 'sans-serif'],
+          },
+           backgroundImage: { 
+             'pattern': "url('images/patterns/shang_pattern_subtle.svg')", 
+            'soccer-pattern': "url('images/patterns/soccer_pattern_subtle.svg')", 
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css">
+   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/js-yaml/4.1.0/js-yaml.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/15.0.7/marked.min.js"></script>
+</head>
+<body class="bg-ivory-white font-sans">
+  <div class="min-h-screen flex flex-col">
+     <header class="bg-dark-black shadow-md fixed w-full z-50" id="header-container"></header>
+
+    <main class="flex-grow mt-16">
+      <section class="banner-section" id="banner-container"></section>
+
+      <section class="py-16 bg-ivory-white relative">
+        <div class="container mx-auto px-4 relative z-10">
+          <div class="max-w-5xl mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-6 text-china-red section-title-shang">中国足球：世界之巅的传奇</h2>
+            <div class="bg-white rounded-xl shadow-lg p-8 md:p-12 border border-gold text-left">
+              <p class="text-lg leading-relaxed mb-6 text-dark-black">
+                历史性的辉煌时刻！中国国家男子足球队在万众瞩目下，经过艰苦卓绝的拼搏，首次捧起大力神杯，加冕2026年世界杯冠军！这不仅仅是一场体育赛事的胜利，更是几代中国足球人梦想的实现，是民族精神与坚韧意志的极致展现。
+              </p>
+              <p class="text-lg leading-relaxed mb-6 text-dark-black">
+                从亚洲区预选赛的鏖战突围，到小组赛阶段的惊险晋级，再到淘汰赛中连克强敌、一路过关斩将，中国队向世界展示了前所未有的技战术水平、钢铁般的团队协作以及永不放弃的冠军之心。
+              </p>
+              <p class="text-lg leading-relaxed text-dark-black">
+                本网站将带您全方位回顾这段波澜壮阔的夺冠征程：重温每一场经典战役，深入了解冠军阵容中的每一位英雄球员与功勋教练，共同感受那些激动人心、永载史册的荣耀瞬间。这不仅是一段传奇的记录，更是一个崭新时代的序章——中国足球，已昂首屹立于世界之巅！
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="absolute top-0 left-0 w-full h-full opacity-5 bg-pattern"></div>
+      </section>
+
+      <section class="py-16 bg-gradient-to-b from-white to-gray-100">
+        <div class="container mx-auto px-4">
+          <h2 class="text-3xl font-bold mb-12 text-center text-bronze-green section-title-shang">中国队世界杯数据概览</h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="stats-container">
+            <!-- 数据卡片将通过JS动态加载 -->
+          </div>
+           <div class="text-center mt-12">
+             <a href="match_data.html" class="inline-block px-8 py-3 bg-bronze-green text-white rounded-full shadow-md hover:bg-dark-bronze transition duration-300 font-semibold">查看详细赛事数据与分析</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-16 bg-white relative overflow-hidden">
+        <div class="container mx-auto px-4 relative z-10">
+          <h2 class="text-3xl font-bold mb-12 text-center text-china-red section-title-shang">世界杯完整征程回顾</h2>
+          <div class="schedule-container" id="schedule-container">
+            <!-- 赛程表将通过JS动态加载 -->
+          </div>
+           <div class="text-center mt-12">
+             <a href="documentary.html" class="inline-block px-8 py-3 bg-china-red text-white rounded-full shadow-md hover:bg-red-700 transition duration-300 font-semibold">回顾完整夺冠之路 (纪录片模式)</a>
+          </div>
+        </div>
+        <div class="absolute top-0 left-0 w-full h-full bg-soccer-pattern opacity-5"></div>
+      </section>
+
+      <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+          <h2 class="text-3xl font-bold mb-12 text-center text-gold section-title-shang" style="color: #FFD700;">冠军高光瞬间</h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-white rounded-xl shadow-md overflow-hidden transform transition duration-300 hover:shadow-xl hover:-translate-y-1 border border-bronze">
+              <div class="h-64 bg-gray-300 flex items-center justify-center text-gray-500 italic">
+                  <img src="images/highlights/highlight_hou_yuchen_france.jpg" alt="侯宇辰半决赛绝杀法国" class="w-full h-full object-cover">
+              </div>
+              <div class="p-6">
+                <h3 class="text-xl font-bold mb-2 text-bronze-green">侯宇辰：半决赛补时绝杀法国！</h3>
+                <p class="text-gray-700 leading-relaxed">面对卫冕冠军法国队，比赛胶着至伤停补时最后一刻，侯宇辰接到张华手术刀般长传，冷静扣过防守球员，一脚低射洞穿球门！2-1！中国队凭借此球绝杀晋级决赛！</p>
+                <a href="highlights.html#houyuchen_goal" class="inline-block mt-4 text-china-red font-semibold hover:underline">观看完整片段 →</a>
+              </div>
+            </div>
+            <div class="bg-white rounded-xl shadow-md overflow-hidden transform transition duration-300 hover:shadow-xl hover:-translate-y-1 border border-bronze">
+              <div class="h-64 bg-gray-300 flex items-center justify-center text-gray-500 italic">
+                  <img src="images/highlights/highlight_lin_tao_germany_pk.jpg" alt="林涛点球大战神勇扑救" class="w-full h-full object-cover">
+              </div>
+              <div class="p-6">
+                <h3 class="text-xl font-bold mb-2 text-bronze-green">林涛：点球大战神级表现！</h3>
+                <p class="text-gray-700 leading-relaxed">1/8决赛对阵东道主德国队，比赛被拖入残酷的点球大战。门将林涛凭借惊人的判断和出色的反应，连续扑出两粒点球，成为球队历史性晋级八强的最大功臣！</p>
+                <a href="highlights.html#lintao_saves" class="inline-block mt-4 text-china-red font-semibold hover:underline">观看完整片段 →</a>
+              </div>
+            </div>
+          </div>
+          <div class="text-center mt-12">
+            <a href="highlights.html" class="inline-block px-8 py-3 bg-gold text-dark-black rounded-full shadow-md hover:bg-yellow-400 transition duration-300 font-semibold">查看更多精彩瞬间</a>
+          </div>
+        </div>
+      </section>
+
+        <section class="py-16 bg-ivory-white relative overflow-hidden">
+            <div class="container mx-auto px-4 relative z-10">
+                <h2 class="text-3xl font-bold mb-12 text-center text-bronze-green section-title-shang">功勋主帅：亚历山大·诺瓦克</h2>
+                <div id="coach-details" class="bg-white rounded-xl shadow-lg p-8 max-w-3xl mx-auto border border-gold">
+                    <div class="flex flex-col md:flex-row items-center md:items-start">
+                        <div class="md:w-1/3 flex justify-center md:justify-start mb-6 md:mb-0">
+                            <div class="w-40 h-40 rounded-full bg-gray-300 flex items-center justify-center text-gray-500 text-sm italic overflow-hidden border-4 border-gold">
+                                 <img src="images/coach/alexander_novak.png" alt="主教练亚历山大·诺瓦克" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                        <div class="md:w-2/3 md:pl-8 text-center md:text-left">
+                            <h3 class="text-2xl font-bold mb-3 text-dark-bronze">亚历山大·诺瓦克</h3>
+                            <p class="text-gray-700 mb-4">国籍: 塞尔维亚 | 年龄: 55岁</p>
+                            <p class="text-gray-600 italic mb-4">"我来到这里，是为了唤醒沉睡的巨龙。中国足球拥有成功的基因，我们需要的只是信念、科学与汗水。"</p>
+                            <p class="text-gray-700 leading-relaxed">
+                                世界级名帅，以其严谨的战术体系、卓越的球员激励能力和大胆的改革魄力著称。他为中国队带来了全新的训练理念和比赛哲学，彻底改变了球队的精神面貌和技战术打法。在他的精心调教下，中国队众志成城，摆脱了过去的阴影，变得更加自信、顽强和富有创造力。他不仅敢于启用新人，更善于激发老将的潜力，是这支冠军之师当之无愧的灵魂人物和总设计师。
+                            </p>
+                            <a href="team_roster.html#coach-card-details" class="inline-block mt-4 text-china-red font-semibold hover:underline">深入了解诺瓦克教练 →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="absolute bottom-0 left-0 w-full h-full opacity-5 bg-soccer-pattern rotate-180"></div>
+        </section>
+
+        <section class="py-16 bg-gray-50">
+            <div class="container mx-auto px-4">
+                 <h2 class="text-3xl font-bold mb-12 text-center text-china-red section-title-shang">球迷互动专区</h2>
+                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 text-center">
+                     <a href="fan_voice.html#voting" class="block p-8 bg-white rounded-xl shadow-md border border-gold transform transition duration-300 hover:shadow-xl hover:-translate-y-1 aspect-square flex flex-col justify-center items-center">
+                         <svg class="h-16 w-16 mb-4 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16.5 18.5l-4.5-4.5M16.5 18.5V14M16.5 18.5H12M17.25 6.75H6.75a1.5 1.5 0 000 3h10.5a1.5 1.5 0 000-3zM9 12.75L6.75 15l-2.25-2.25"></path></svg>
+                         <h3 class="text-xl font-bold text-bronze-green mb-2">最佳进球投票</h3>
+                         <p class="text-gray-600 text-sm">为您心中的NO.1喝彩！</p>
+                     </a>
+                      <a href="fan_voice.html#memories" class="block p-8 bg-white rounded-xl shadow-md border border-gold transform transition duration-300 hover:shadow-xl hover:-translate-y-1 aspect-square flex flex-col justify-center items-center">
+                         <svg class="h-16 w-16 mb-4 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"></path></svg>
+                         <h3 class="text-xl font-bold text-bronze-green mb-2">我的世界杯记忆</h3>
+                         <p class="text-gray-600 text-sm">分享您与国足的荣耀时刻！</p>
+                     </a>
+                      <a href="merchandise.html" class="block p-8 bg-white rounded-xl shadow-md border border-gold transform transition duration-300 hover:shadow-xl hover:-translate-y-1 aspect-square flex flex-col justify-center items-center">
+                          <svg class="h-16 w-16 mb-4 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg>
+                         <h3 class="text-xl font-bold text-bronze-green mb-2">冠军纪念品</h3>
+                         <p class="text-gray-600 text-sm">收藏属于您的荣耀印记！</p>
+                     </a>
+                 </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-dark-black text-white py-10" id="footer-container"></footer>
+  </div>
+
+  <script src="components/navigation.js"></script>
+  <script src="components/header.js"></script>
+  <script src="components/footer.js"></script>
+  <script src="components/banner.js"></script>
+  <script src="components/teamStats.js"></script>
+  <script src="components/schedule.js"></script>
+  <!-- teamData.json is loaded within script.js now, no need for separate script tag here -->
+  <script src="script.js"></script>
+   <script>
+    // Specific initializations for index.html are handled by the main script.js DOMContentLoaded listener
+   </script>
+</body>
+</html>

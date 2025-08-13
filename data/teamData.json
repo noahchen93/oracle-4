@@ -1,0 +1,529 @@
+{
+  "players": [
+    {
+      "id": 1,
+      "name": "林涛",
+      "number": 1,
+      "position": "门将",
+      "age": 26,
+      "height": "192cm",
+      "weight": "85kg",
+      "club": "上海海港",
+      "role": "定海神针，后防指挥官，点球专家",
+      "technical_data": {
+        "passing_accuracy": "78%",
+        "shot_stopping": "92%",
+        "handling": "88%",
+        "reactions": "90%",
+        "aerial_ability": "9/10",
+        "command_of_area": "8.5/10"
+      },
+      "style": "反应神速，门线技术出色，高空球控制稳定，指挥防线经验丰富，具备强大的心理素质，尤其擅长扑救点球。",
+      "worldcup_stats": {
+        "appearances": 7,
+        "goals_conceded": 5,
+        "clean_sheets": 2,
+        "saves": 35,
+        "penalties_saved_shootout": 2 
+      },
+      "background": "出身于著名青训体系，经历多场国内外大赛磨砺，心理素质极为过硬。在对阵德国队的点球大战中一战封神，成为晋级的关键英雄。",
+      "avatar_url": "images/avatars/lin_tao.png"
+    },
+     {
+      "id": 2,
+      "name": "王磊",
+      "number": 5,
+      "position": "中后卫",
+      "age": 29,
+      "height": "188cm",
+      "weight": "83kg",
+      "club": "山东泰山",
+      "role": "防线核心，高空霸主，定位球威胁",
+      "technical_data": {
+        "passing_accuracy": "88%",
+        "tackling": "85%",
+        "heading_accuracy": "92%",
+        "interceptions": "80%",
+        "strength": "9/10",
+        "positioning": "9/10"
+      },
+      "style": "位置感极佳，正面防守稳固，头球能力出众，是球队防空和定位球进攻的重要棋子，具备领袖气质。",
+      "worldcup_stats": {
+        "appearances": 7,
+        "goals": 1, 
+        "assists": 0,
+        "interceptions": 15,
+        "tackles_won": 20,
+        "clearances": 30
+      },
+      "background": "经验丰富的老将，国家队后防中坚。以其稳定的发挥和卓越的领导力著称。对阵德国队时攻入关键头球，为球队打开胜利之门。",
+       "avatar_url": "images/avatars/wang_lei.png"
+    },
+     {
+      "id": 3,
+      "name": "张华",
+      "number": 10,
+      "position": "中场 (组织核心)",
+      "age": 28,
+      "height": "178cm",
+      "weight": "70kg",
+      "club": "北京国安",
+      "role": "中场大脑，节奏控制者，球队队长",
+      "technical_data": {
+        "passing_accuracy": "93%",
+        "vision": "95%",
+        "dribbling": "85%",
+        "long_passing": "90%",
+        "set_pieces": "88%",
+        "work_rate": "8/10"
+      },
+      "style": "视野开阔，传球精准致命，组织调度能力极强，能在狭小空间内从容处理球，是球队当之无愧的节拍器和进攻发动机。",
+      "worldcup_stats": {
+        "appearances": 7,
+        "goals": 1,
+        "assists": 4, 
+        "key_passes": 28,
+        "recoveries": 35,
+        "distance_covered_avg": "11.5km"
+      },
+      "background": "技术细腻的球场艺术家，中国国家队队长。以其非凡的创造力和组织才能将球队捏合成一个高效运转的整体，多次送出关键助攻。",
+       "avatar_url": "images/avatars/zhang_hua.png"
+    },
+     {
+      "id": 4,
+      "name": "李明",
+      "number": 7,
+      "position": "前锋/边锋",
+      "age": 23,
+      "height": "180cm",
+      "weight": "75kg",
+      "club": "皇家社会 (西甲)",
+      "role": "锋线尖刀，关键先生，金靴得主",
+      "technical_data": {
+        "finishing": "94%",
+        "speed": "95%",
+        "agility": "92%",
+        "dribbling": "90%",
+        "shot_power": "90%",
+        "off_ball_movement": "93%"
+      },
+      "style": "速度风驰电掣，突破犀利如刀，射门果断精准，具备在任何情况下改变比赛走向的超强个人能力。是对方后卫的噩梦。",
+      "worldcup_stats": {
+        "appearances": 7,
+        "goals": 5, 
+        "assists": 2,
+        "shots_on_target": 20,
+        "dribble_success_rate": "65%"
+      },
+      "background": "闪耀欧洲赛场的中国希望之星，本届世界杯横空出世，凭借一系列精彩绝伦的进球（包括决赛梅开二度）荣膺赛事金靴奖，成为国家英雄。",
+      "avatar_url": "images/avatars/li_ming.png"
+    },
+     {
+      "id": 5,
+      "name": "秦昊",
+      "number": 11,
+      "position": "边锋/影锋",
+      "age": 25,
+      "height": "175cm",
+      "weight": "68kg",
+      "club": "武汉三镇",
+      "role": "边路快马，反击利刃，突破好手",
+      "technical_data": {
+        "finishing": "80%",
+        "speed": "96%",
+        "acceleration": "97%",
+        "dribbling": "88%",
+        "crossing_accuracy": "75%",
+        "stamina": "8.5/10"
+      },
+      "style": "爆发力与绝对速度惊人，擅长边路一对一突破和快速反击中的致命一传，是球队战术体系中不可或缺的爆点。",
+       "worldcup_stats": {
+        "appearances": 6,
+        "goals": 1,
+        "assists": 3,
+        "dribbles_completed": 18,
+        "key_passes": 12
+      },
+      "background": "国内联赛顶级边锋，在世界杯舞台上贡献了多次精彩的边路强行突破和关键助攻。对阵克罗地亚攻入制胜金球，价值千金。",
+      "avatar_url": "images/avatars/qin_hao.png"
+    },
+     {
+      "id": 6,
+      "name": "侯宇辰",
+      "number": 8,
+      "position": "中场 (攻击型/B2B)",
+      "age": 22,
+      "height": "182cm",
+      "weight": "76kg",
+      "club": "天津津门虎",
+      "role": "中场黑马，后插上专家，远射高手",
+      "technical_data": {
+        "finishing": "85%",
+        "long_shots": "88%",
+        "stamina": "90%",
+        "passing_accuracy": "86%",
+        "positioning_attacking": "90%",
+        "work_rate": "9/10"
+      },
+      "style": "跑动积极，覆盖范围大，善于捕捉战机完成致命一击，尤其擅长禁区外的远射和后排插上得分。",
+       "worldcup_stats": {
+        "appearances": 7,
+        "goals": 2, 
+        "assists": 1,
+        "shots_on_target": 10,
+        "distance_covered_avg": "12km"
+      },
+      "background": "年轻且充满活力的中场球员，以其关键时刻的进球能力成为球队的惊喜。小组赛对阵哥伦比亚的远射扳平，以及半决赛对阵法国的读秒绝杀，均载入史册。",
+      "avatar_url": "images/avatars/hou_yuchen.png"
+    },
+     {
+      "id": 7,
+      "name": "陈志远",
+      "number": 6,
+      "position": "后腰/防守型中场",
+      "age": 27,
+      "height": "185cm",
+      "weight": "80kg",
+      "club": "上海申花",
+      "role": "中场屏障，拦截机器，转换枢纽",
+      "technical_data": {
+        "tackling": "92%",
+        "interceptions": "90%",
+        "stamina": "95%",
+        "passing_accuracy_short": "90%",
+        "strength": "8.5/10",
+        "positioning_defensive": "93%"
+      },
+      "style": "防守覆盖面积大，拦截凶狠且精准，能有效瓦解对方攻势并保护后防线，是球队中场防守的绝对核心和由守转攻的关键一环。",
+       "worldcup_stats": {
+        "appearances": 7,
+        "goals": 0,
+        "assists": 0,
+        "tackles_won_rate": "88%",
+        "recoveries": 55,
+        "successful_duels": "70%"
+      },
+      "background": "低调但不可或缺的防守型中场悍将，以其不懈的奔跑和强悍的防守为球队的攻防平衡提供了坚实基础。",
+       "avatar_url": "images/avatars/chen_zhiyuan.png"
+    },
+    {
+       "id": 8,
+       "name": "吴斌",
+       "number": 3,
+       "position": "左后卫",
+       "age": 24,
+       "height": "180cm",
+       "weight": "75kg",
+       "club": "广州队",
+       "role": "边路飞翼，攻守兼备",
+       "technical_data": {
+         "tackling": "80%",
+         "crossing_accuracy": "82%",
+         "speed": "90%",
+         "stamina": "92%",
+         "dribbling": "78%",
+         "defensive_positioning": "80%"
+       },
+       "style": "体能充沛，上下往返能力极强，传中落点精准，能为前场提供持续火力支援，同时防守端也表现稳健。",
+        "worldcup_stats": {
+         "appearances": 6,
+         "goals": 0,
+         "assists": 2,
+         "cross_accuracy_successful": "45%",
+         "tackles": 18
+       },
+       "background": "充满活力的左边后卫，在攻防两端都有出色贡献，是球队边路战术体系中的重要棋子。",
+       "avatar_url": "images/avatars/wu_bin.png"
+    },
+    {
+       "id": 9,
+       "name": "刘畅",
+       "number": 2,
+       "position": "右后卫",
+       "age": 26,
+       "height": "183cm",
+       "weight": "78kg",
+       "club": "北京国安",
+       "role": "稳健铁闸，后场出球点",
+       "technical_data": {
+         "tackling": "85%",
+         "passing_accuracy": "89%",
+         "speed": "85%",
+         "stamina": "88%",
+         "defensive_awareness": "88%",
+         "interceptions": "82%"
+       },
+       "style": "防守技术扎实，位置感出色，一对一防守能力强，并且具备不错的向前传球能力，是后防线上可靠的一员。",
+        "worldcup_stats": {
+         "appearances": 7,
+         "goals": 0,
+         "assists": 1,
+         "interceptions": 15,
+         "passes_completed": "Over 350"
+       },
+       "background": "低调实用的右边后卫，在多场强强对话中表现出色，多次成功限制对方核心边路球员的发挥。",
+       "avatar_url": "images/avatars/liu_chang.png"
+    },
+    {
+       "id": 10,
+       "name": "高宇",
+       "number": 4,
+       "position": "中后卫",
+       "age": 25,
+       "height": "190cm",
+       "weight": "86kg",
+       "club": "深圳队",
+       "role": "高空铁塔，协防补位专家",
+       "technical_data": {
+         "tackling": "82%",
+         "aerial_duels_won_rate": "90%",
+         "strength": "92%",
+         "speed": "75%",
+         "clearances": "85%",
+         "marking": "80%"
+       },
+       "style": "身体对抗能力极强，制空能力突出，是禁区内的空中屏障。协防意识好，与王磊组成稳固的中卫搭档。",
+         "worldcup_stats": {
+         "appearances": 6,
+         "goals": 0,
+         "assists": 0,
+         "aerial_duels_won": "80%",
+         "clearances": 25
+       },
+       "background": "年轻且富有潜力的强力中后卫，在多场比赛中首发或替补登场，有效化解了对方的高空轰炸。",
+       "avatar_url": "images/avatars/gao_yu.png"
+    },
+     {
+       "id": 11,
+       "name": "孙伟",
+       "number": 16,
+       "position": "中场 (防守型/B2B)",
+       "age": 24,
+       "height": "180cm",
+       "weight": "74kg",
+       "club": "河南嵩山龙门",
+       "role": "中场扫荡者，跑不死",
+       "technical_data": {
+         "tackling": "88%",
+         "interceptions": "85%",
+         "stamina": "96%",
+         "aggression": "90%",
+         "passing_accuracy": "83%",
+         "work_rate": "10/10"
+       },
+       "style": "球风硬朗，拦截凶狠，跑动范围极大，能有效限制对方中场组织，是中场的“拼命三郎”。",
+        "worldcup_stats": {
+         "appearances": 5,
+         "goals": 0,
+         "assists": 0,
+         "tackles_won": "82%",
+         "distance_covered_avg_when_played": "11km"
+       },
+       "background": "作风顽强的中场工兵，在关键比赛中作为轮换或替补登场，为球队中场注入了活力和硬度。",
+       "avatar_url": "images/avatars/sun_wei.png"
+    },
+    {
+       "id": 12,
+       "name": "赵旭",
+       "number": 15,
+       "position": "中锋",
+       "age": 24,
+       "height": "186cm",
+       "weight": "80kg",
+       "club": "长春亚泰",
+       "role": "传统中锋，战术支点",
+       "technical_data": {
+         "finishing": "78%",
+         "heading_accuracy": "85%",
+         "strength": "90%",
+         "hold_up_play": "88%",
+         "aerial_ability": "86%",
+         "target_man_skills": "8.5/10"
+       },
+       "style": "身体强壮，背身拿球和做球能力出色，是球队重要的战术支点，也能在禁区内利用头球和抢点完成致命一击。",
+        "worldcup_stats": {
+         "appearances": 4,
+         "goals": 0,
+         "assists": 1,
+         "aerial_duels_won": "75%",
+         "shots": 6
+       },
+       "background": "典型的九号中锋，在特定战术安排下（如需要高空优势或强攻时）能发挥奇效，为队友创造机会。",
+       "avatar_url": "images/avatars/zhao_xuri.png"
+    },
+    {
+       "id": 13,
+       "name": "钱俊",
+       "number": 18,
+       "position": "中场 (全能型)",
+       "age": 26,
+       "height": "175cm",
+       "weight": "69kg",
+       "club": "浙江队",
+       "role": "中场多面手，万金油",
+       "technical_data": {
+         "passing_accuracy": "87%",
+         "stamina": "93%",
+         "versatility": "90%",
+         "vision": "80%",
+         "defensive_contribution": "80%",
+         "work_rate": "9.5/10"
+       },
+       "style": "技术全面，能胜任中场的多个位置，覆盖面积大，攻守均衡，是球队重要的轮换球员，确保中场始终保持活力。",
+         "worldcup_stats": {
+         "appearances": 6,
+         "goals": 0,
+         "assists": 1,
+         "distance_covered_total": "High",
+         "pass_completion_rate_attacking_third": "75%"
+       },
+       "background": "勤勉务实的中场球员，以其不知疲倦的奔跑和全面的技术能力为球队的轮换和战术变化提供了有力支持。",
+       "avatar_url": "images/avatars/qian_jun.png"
+    },
+    {
+       "id": 14,
+       "name": "周鹏",
+       "number": 21,
+       "position": "边锋/边前卫",
+       "age": 22,
+       "height": "170cm",
+       "weight": "65kg",
+       "club": "成都蓉城",
+       "role": "速度型奇兵，替补尖刀",
+       "technical_data": {
+         "speed": "98%",
+         "acceleration": "99%",
+         "agility": "93%",
+         "dribbling_at_speed": "85%",
+         "crossing": "70%",
+         "impact_sub_potential": "9/10"
+       },
+       "style": "拥有令人震惊的绝对速度和爆发力，擅长利用速度强行突破，能在比赛末段作为奇兵冲击对手疲惫的防线。",
+        "worldcup_stats": {
+         "appearances": 3,
+         "goals": 0,
+         "assists": 0,
+         "dribbles_completed_per_90": "High",
+         "minutes_played": 95
+       },
+       "background": "边路快马，通常在比赛胶着或需要提速时替补登场，其速度往往能给对手带来巨大麻烦。",
+       "avatar_url": "images/avatars/zhou_peng.png"
+    },
+    {
+       "id": 15,
+       "name": "郑凯",
+       "number": 17,
+       "position": "前腰/攻击型中场",
+       "age": 27,
+       "height": "183cm",
+       "weight": "77kg",
+       "club": "上海申花",
+       "role": "前场组织者，致命传球手",
+       "technical_data": {
+         "passing_accuracy": "91%",
+         "vision": "92%",
+         "creativity": "88%",
+         "technique": "85%",
+         "through_balls_accuracy": "90%",
+         "set_piece_delivery": "80%"
+       },
+       "style": "具备出色的脚下技术和开阔的视野，擅长送出精准的直塞球和富有想象力的传球，是撕开对手密集防线的重要武器。",
+        "worldcup_stats": {
+         "appearances": 5,
+         "goals": 0,
+         "assists": 2,
+         "key_passes": 15,
+         "chances_created": 10
+       },
+       "background": "技术精湛的攻击型中场，是球队进攻端重要的变化棋子，能通过传球瞬间改变局势。",
+       "avatar_url": "images/avatars/zheng_kai.png"
+    },
+     {
+       "id": 16,
+       "name": "武磊",
+       "number": 9,
+       "position": "前锋/影锋",
+       "age": 31, 
+       "height": "174cm",
+       "weight": "69kg",
+       "club": "上海海港 (回归)",
+       "role": "经验丰富的老将，精神领袖，抢点型前锋",
+       "technical_data": {
+         "finishing": "88%",
+         "positioning_attacking": "95%",
+         "off_ball_movement": "96%",
+         "experience": "10/10",
+         "composure": "90%",
+         "speed_initial_burst": "80%"
+       },
+       "style": "跑位机敏，门前嗅觉灵敏，把握机会能力强。作为经验丰富的老将，是球队重要的精神支柱和更衣室领袖。",
+        "worldcup_stats": {
+         "appearances": 7, 
+         "goals": 0, 
+         "assists": 0,
+         "minutes_played": "Varied, often impactful sub",
+         "leadership_on_field": true
+       },
+       "background": "中国足球的标志性人物之一，虽然因年龄和战术原因可能并非场场首发，但其丰富的比赛经验、关键时刻的冷静以及场上场下的领袖作用对球队夺冠至关重要。",
+       "avatar_url": "images/avatars/wu_lei.png"
+    },
+    {
+       "id": 17,
+       "name": "杨帆",
+       "number": 23,
+       "position": "中场 (全能/B2B)",
+       "age": 21,
+       "height": "179cm",
+       "weight": "72kg",
+       "club": "阿贾克斯 (荷甲)",
+       "role": "中场新星，潜力无限",
+       "technical_data": {
+         "passing_accuracy": "89%",
+         "vision": "85%",
+         "stamina": "92%",
+         "tackling": "78%",
+         "dribbling": "80%",
+         "long_range_shooting": "82%"
+       },
+       "style": "技术全面，覆盖范围大，攻守兼备，具备出色的比赛阅读能力和一定的远射威胁，是中国中场未来的希望之星。",
+        "worldcup_stats": {
+         "appearances": 3,
+         "goals": 0,
+         "assists": 1,
+         "injury_details": "在对阵哥伦比亚的小组赛中膝盖受伤，提前结束世界杯征程。",
+         "minutes_played": 180
+       },
+       "background": "备受期待的留洋新星，在小组赛阶段表现抢眼，展现了巨大潜力。不幸在对阵哥伦比亚的比赛中受伤，无缘后续淘汰赛，但其前期贡献仍值得铭记。",
+       "avatar_url": "images/avatars/yang_fan.png"
+    },
+      { 
+       "id": 18, "name": "魏震", "number": 13, "position": "后卫 (中后卫/边后卫)", "age": 23, "height": "188cm", "weight": "82kg", "club": "天津津门虎", "role": "后防多面手替补","technical_data":{"versatility":"8/10", "tackling":"7.5/10"},"style":"身体素质好，能适应多个防守位置。","worldcup_stats":{"appearances":1, "minutes_played": 20},"background":"年轻的后防球员，为球队提供了阵容深度。","avatar_url": "images/avatars/avatar_default.png"
+    },
+    {
+       "id": 19, "name": "段刘愚", "number": 20, "position": "中场 (攻击型/组织型)", "age": 25, "height": "180cm", "weight": "73kg", "club": "山东泰山", "role": "中场技术型轮换","technical_data":{"creativity":"7.5/10", "passing":"8/10"},"style":"脚下技术较为细腻，具备一定组织能力。","worldcup_stats":{"appearances":2, "minutes_played": 45},"background":"技术型中场，在部分比赛中替补登场，丰富了中场战术选择。","avatar_url": "images/avatars/avatar_default.png"
+    },
+    {
+       "id": 20, "name": "朱辰杰", "number": 22, "position": "中后卫", "age": 23, "height": "185cm", "weight": "79kg", "club": "上海申花", "role": "年轻中卫替补","technical_data":{"potential":"8.5/10", "aerial_ability":"8/10"},"style":"有潜力的年轻中后卫，身体条件不俗。","worldcup_stats":{"appearances":1, "minutes_played": 15},"background":"被视为中国后防未来的希望之一，在本次大赛中获得宝贵经验。","avatar_url": "images/avatars/avatar_default.png"
+    },
+     {
+       "id": 21, "name": "郭田雨", "number": 19, "position": "前锋 (中锋)", "age": 24, "height": "192cm", "weight": "88kg", "club": "山东泰山", "role": "高点中锋替补","technical_data":{"strength":"9/10", "heading":"8.5/10"},"style":"典型的高中锋，冲击力强，头球有优势。","worldcup_stats":{"appearances":2, "minutes_played": 30},"background":"作为战术后手，在需要加强高空轰炸时登场。","avatar_url": "images/avatars/avatar_default.png"
+    },
+     {
+       "id": 22, "name": "韦世豪", "number": 14, "position": "前锋/边锋", "age": 28, "height": "177cm", "weight": "70kg", "club": "武汉三镇", "role": "攻击线多面手，替补奇兵","technical_data":{"dribbling":"8/10", "aggression":"8.5/10"},"style":"个人突破能力较强，具备改变比赛节奏的潜力。","worldcup_stats":{"appearances":3, "minutes_played": 60},"background":"攻击线上的多面手，其犀利的突破和不俗的得分能力为球队提供了更多选择。","avatar_url": "images/avatars/avatar_default.png"
+    },
+     {
+       "id": 23, "name": "颜骏凌", "number": 12, "position": "门将", "age": 32, "height": "191cm", "weight": "87kg", "club": "上海海港", "role": "经验丰富的替补门将","technical_data":{"experience":"9/10", "shot_stopping":"8/10"},"style":"经验丰富，发挥稳定，是门将位置上的可靠后备。","worldcup_stats":{"appearances":0},"background":"作为经验丰富的门将，为球队提供了稳定的后备保障，并在训练中给予年轻门将指导。","avatar_url": "images/avatars/avatar_default.png"
+    }
+  ],
+   "coach": {
+    "name": "亚历山大·诺瓦克 (Alexander Novak)",
+    "nationality": "塞尔维亚",
+    "age": 55,
+    "background": "世界级名帅，拥有丰富的俱乐部及国家队执教履历。曾带领多支欧洲劲旅在国内联赛和洲际赛事中取得辉煌成就，并有带领其他国家队在国际大赛中创造佳绩的经验。在接手中国队前，对亚洲足球及中国球员特点进行了长达数月的深入研究与分析。",
+    "philosophy": "强调纪律严明、团队至上、高强度压迫与快速攻防转换。极度重视球员的体能储备、战术执行力与精神意志力。认为足球是智慧与力量的结合，鼓励球员在场上展现创造力，但必须服务于整体战术框架。",
+    "style": "场边指挥激情四射，充满感染力，但在战术布置与临场调整上则展现出惊人的冷静与果断。善于根据对手特点及比赛进程进行针对性变阵与换人。与球员沟通能力强，恩威并施，深受队员们的信任与尊敬。",
+    "achievements_pre_china": ["带领贝尔格莱德红星获得欧联杯冠军", "带领拉齐奥获得意大利杯冠军", "带领塞尔维亚国家队历史性闯入欧洲杯四强"],
+    "tactical_evolution_worldcup": "预选赛阶段，主要打造球队的防守体系和快速反击能力。进入世界杯决赛圈后，根据不同对手特点，在保持防守韧性的基础上，逐步增加了中前场的控球与压迫强度。淘汰赛阶段，更是展现了其战术大师风范，针对德国的高举高打、克罗地亚的铁血防守、法国的边路冲击以及阿根廷的强大中场，都制定了极具针对性的克敌之策，其临场调整多次成为比赛转折点。",
+    "impact_on_china": "诺瓦克的到来，为中国足球带来了前所未有的先进训练理念、科学的备战方法和严谨的战术体系。他不仅提升了球员的技战术水平，更重要的是重塑了球队的精神面貌，注入了强大的自信心与永不言败的斗志。他大胆启用有潜力的新人，同时充分激发了老将的第二春，将球队凝聚成一个充满战斗力的整体，是中国队此次历史性夺冠当之无愧的“总设计师”和灵魂人物。"
+   }
+}

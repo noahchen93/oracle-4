@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="逐梦冠军：中国足球世界之巅 - 球队阵容，详细了解中国队2026世界杯冠军阵容中的每一位英雄球员及功勋主教练。">
+    <meta name="keywords" content="中国足球, 世界杯冠军, 球队阵容, 球员档案, 国家队名单, 教练介绍">
+    <title>冠军阵容 - 逐梦冠军</title>
+     <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'china-red': '#CD0000',
+                        'gold': '#FFD700',
+                        'bronze-green': '#2C5545', 
+                        'dark-black': '#1C1C1C',
+                        'ivory-white': '#FFFFF0',
+                        'bronze': '#A67B5B',
+                        'jade-green': '#00A86B',
+                        'turquoise': '#40E0D0',
+                        'dark-bronze': '#613f32',
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans SC"', 'sans-serif'],
+                    },
+                     backgroundImage: {
+                         'pattern': "url('images/patterns/shang_pattern_subtle.svg')", 
+                        'soccer-pattern': "url('images/patterns/soccer_pattern_subtle.svg')", 
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="styles.css">
+     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-ivory-white font-sans text-dark-black">
+     <div class="min-h-screen flex flex-col">
+        <header class="bg-dark-black shadow-md fixed w-full z-50" id="header-container"></header>
+
+        <main class="flex-grow mt-16" id="main-content">
+           <!-- Content for team roster will be dynamically injected here by script.js -->
+           <!-- This serves as a loading/fallback message if JS fails or data is slow -->
+            <div class="container mx-auto px-4 py-12 text-center">
+                <p class="text-xl text-bronze-green animate-pulse">正在加载冠军阵容数据，请稍候...</p>
+            </div>
+        </main>
+
+        <footer class="bg-dark-black text-white py-10" id="footer-container"></footer>
+     </div>
+
+    <script src="components/navigation.js"></script>
+    <script src="components/header.js"></script>
+    <script src="components/footer.js"></script>
+     <!-- teamData.json is fetched by script.js, no need for direct script tag for the JSON file -->
+     <script src="script.js"></script>
+     <script>
+        document.addEventListener('DOMContentLoaded', () => {
+         // Components init and page-specific rendering (renderTeamRosterPage)
+         // are handled by the main script.js DOMContentLoaded listener.
+        });
+     </script>
+</body>
+</html>

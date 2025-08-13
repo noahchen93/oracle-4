@@ -1,0 +1,210 @@
+/* General Styles */
+body {
+    @apply bg-ivory-white text-dark-black font-sans;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+    margin: 0;
+}
+
+/* Header, Navigation, Footer styles are primarily handled by Tailwind in their JS/HTML components */
+
+/* Banner Styles (from banner.js context) */
+.banner-section {
+    @apply relative overflow-hidden bg-cover bg-center min-h-[70vh] md:min-h-[80vh] flex items-center justify-center text-center;
+    /* Ensure background image path is correct in banner.js */
+}
+.banner-content {
+    @apply z-10 text-white p-4; /* Add padding for smaller screens */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+/* Data Card Styles (Used on index and potentially match_data) */
+.data-card {
+    @apply bg-white rounded-xl shadow-lg overflow-hidden transform transition-all duration-500 ease-out border border-gray-200;
+    @apply flex flex-col; 
+     opacity: 0;
+     transform: translateY(30px) scale(0.98);
+}
+ .data-card.is-visible {
+     opacity: 1;
+     transform: translateY(0) scale(1);
+ }
+
+.data-header {
+    @apply p-4 bg-gray-50 border-b border-gray-200 flex items-center justify-between;
+}
+.data-header h3 {
+    @apply text-bronze-green font-semibold;
+}
+.data-body {
+    @apply p-4 flex-grow; 
+}
+
+/* Schedule Styles (Used on index) */
+.schedule-container {
+    @apply space-y-6 max-w-3xl mx-auto;
+}
+.schedule-stage {
+    @apply bg-white rounded-xl shadow-lg p-6 border-t-4 border-gold; 
+}
+.stage-title {
+    @apply text-china-red font-bold border-b-2 border-gold pb-2 mb-6 text-xl;
+}
+.match-card {
+    @apply bg-ivory-white/60 border-l-4 border-transparent rounded-lg p-4 mb-4 flex flex-col sm:flex-row items-start sm:items-center justify-between transition duration-300 hover:bg-white hover:shadow-md;
+    @apply shadow-sm;
+    position: relative; 
+    z-index: 1;
+}
+.match-teams {
+    @apply flex-grow mr-4 mb-2 sm:mb-0;
+}
+.match-result {
+    @apply font-bold text-lg px-4 py-2 rounded-md min-w-[80px] text-center text-sm sm:text-base;
+    @apply bg-gray-200 text-dark-black;
+}
+.match-card.border-gold { /* Highlighted match border */
+    @apply border-gold;
+}
+.match-card .match-result.bg-gold\/20 { /* Highlighted result background */
+    @apply bg-gold/20 text-china-red;
+}
+
+/* Shared Shang Aesthetic Title Style */
+.section-title-shang {
+    @apply relative pb-3;
+}
+.section-title-shang::after {
+    content: '';
+    display: block;
+    width: 100px; /* Increased width */
+    height: 4px; /* Increased thickness */
+    @apply bg-gradient-to-r from-gold via-china-red to-bronze; /* More complex gradient */
+    margin: 10px auto 0;
+    border-radius: 2px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+/* Gold titles specific style */
+.section-title-shang.text-gold::after {
+    @apply bg-gradient-to-r from-china-red via-gold to-bronze-green;
+}
+
+
+/* Documentary Page Styles */
+.documentary-section .prose {
+    @apply mx-auto text-dark-black; 
+     max-width: 100%; 
+}
+/* Styling for headings within prose, managed by script.js adding .section-title-shang-prose */
+.documentary-section .prose .section-title-shang-prose {
+    @apply text-bronze-green mt-8 mb-4 border-b-2 border-bronze/50 pb-2;
+    letter-spacing: normal; 
+}
+.documentary-section .prose .section-title-shang-prose::after { /* Remove main underline for prose headings */
+    display: none; 
+}
+.documentary-section .prose strong {
+    @apply text-china-red font-semibold;
+}
+.documentary-section .prose ul, .documentary-section .prose ol {
+    @apply list-inside pl-4 text-gray-700 leading-relaxed;
+}
+.documentary-section .prose p {
+    @apply text-gray-800 leading-relaxed mb-4;
+}
+.documentary-section .prose hr {
+    @apply my-10 border-gold/60;
+}
+.documentary-section .prose blockquote {
+    @apply border-l-4 border-bronze bg-bronze/5 pl-4 pr-2 py-2 my-4 italic text-gray-700;
+}
+
+
+/* Merchandise Page Styles */
+.product-card {
+    @apply bg-white rounded-xl shadow-lg overflow-hidden border-2 border-bronze/40 transform transition-all duration-300 ease-in-out hover:shadow-2xl hover:-translate-y-1.5;
+    position: relative; 
+    z-index: 1;
+    display: flex;
+    flex-direction: column; 
+}
+.product-card .product-title-shang {
+    @apply text-dark-bronze;
+}
+.product-card .price {
+    @apply text-china-red font-bold text-xl;
+}
+.product-card img {
+    transition: transform 0.4s ease-in-out;
+    flex-shrink: 0; 
+}
+.product-card:hover img {
+    transform: scale(1.08);
+}
+ .product-card .p-6 {
+      flex-grow: 1; 
+      display: flex;
+      flex-direction: column;
+ }
+
+/* Team Roster Page Styles */
+ .team-roster-section { @apply py-12 bg-ivory-white/50; }
+ .player-card {
+    @apply bg-white rounded-xl shadow-lg overflow-hidden border-2 border-bronze/40 transform transition-all duration-300 ease-in-out hover:shadow-2xl hover:-translate-y-1.5;
+     position: relative; 
+     z-index: 1;
+     display: flex;
+     flex-direction: column;
+  }
+ .player-card img {
+      transition: transform 0.4s ease-in-out, filter 0.3s;
+  }
+  .player-card:hover img {
+      transform: scale(1.08);
+      filter: saturate(1.1);
+  }
+   .coach-card {
+       /* Styling is mostly via Tailwind classes in script.js */
+        position: relative;
+        z-index: 1;
+   }
+
+/* Highlights Page Styles */
+  .highlights-section { @apply py-12 bg-ivory-white/50; }
+  .highlight-card {
+      @apply bg-white rounded-xl shadow-lg overflow-hidden border border-bronze/60 transform transition duration-300 hover:shadow-2xl hover:-translate-y-1.5;
+       position: relative; 
+       z-index: 1;
+  }
+   .highlight-card .video-container img { /* Target img inside video-container */
+       transition: transform 0.4s ease-in-out;
+   }
+  .highlight-card:hover .video-container img { /* Hover effect on card, transform img */
+      transform: scale(1.08);
+  }
+   .video-container { position: relative; }
+    .video-container .play-button-overlay svg { @apply text-gold; } /* Handled by Tailwind, but for clarity */
+
+/* Fan Voice & Match Data Page Styles (Mostly Tailwind in HTML) */
+.fan-voice-section .bg-white,
+.match-data-section .bg-white {
+    position: relative;
+    z-index: 1; /* Ensure content is above background pattern */
+}
+
+/* Prose color override - ensure dark text if not covered by prose plugin specific classes */
+.prose {
+    color: #1C1C1C; 
+}
+.prose p, .prose ul, .prose ol, .prose blockquote, .prose li, .prose td, .prose th {
+     color: #1C1C1C; /* Ensure consistent dark text for readability */
+}
+.prose a {
+    @apply text-china-red hover:text-gold transition-colors;
+}
+
+/* Tailwind CSS Prose Customization (if you use @tailwindcss/typography) */
+/* You would typically configure this in tailwind.config.js, but for static CSS: */
+.prose h1, .prose h2, .prose h3, .prose h4 {
+  @apply text-bronze-green; /* Example customization */
+}

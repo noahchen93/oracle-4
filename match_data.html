@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="逐梦冠军：中国足球世界之巅 - 赛事数据中心，深入分析世界杯期间中国队的球队整体表现与球员个人技术统计。">
+    <meta name="keywords" content="中国足球, 世界杯冠军, 赛事数据, 技术统计, 球员数据, 战术分析, 数据分析">
+    <title>赛事数据中心 - 逐梦冠军</title>
+     <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'china-red': '#CD0000',
+                        'gold': '#FFD700',
+                        'bronze-green': '#2C5545', 
+                        'dark-black': '#1C1C1C',
+                        'ivory-white': '#FFFFF0',
+                        'bronze': '#A67B5B',
+                        'jade-green': '#00A86B',
+                        'turquoise': '#40E0D0',
+                        'dark-bronze': '#613f32',
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans SC"', 'sans-serif'],
+                    },
+                     backgroundImage: {
+                         'pattern': "url('images/patterns/shang_pattern_subtle.svg')", 
+                        'soccer-pattern': "url('images/patterns/soccer_pattern_subtle.svg')", 
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="styles.css">
+     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Placeholder for Chart.js or other data visualization libraries if used later -->
+    <!-- <script src="https://cdn.jsdelivr.net/npm/chart.js"></script> -->
+</head>
+<body class="bg-ivory-white font-sans text-dark-black">
+     <div class="min-h-screen flex flex-col">
+        <header class="bg-dark-black shadow-md fixed w-full z-50" id="header-container"></header>
+
+        <main class="flex-grow mt-16" id="main-content">
+            <section class="match-data-section py-12 bg-ivory-white/50 relative overflow-hidden">
+                <div class="container mx-auto px-4 relative z-10">
+                    <h2 class="text-4xl md:text-5xl font-bold mb-12 text-bronze-green text-center section-title-shang">赛事数据与技战术分析</h2>
+
+                    <!-- Team Overall Statistics -->
+                    <div class="bg-white rounded-xl shadow-lg p-8 mb-10 border border-gold">
+                        <h3 class="text-2xl font-bold mb-6 text-china-red">中国队整体关键数据 (世界杯决赛圈)</h3>
+                        <div id="team-detailed-stats" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <!-- Placeholder: Data will be populated here, potentially with charts -->
+                            <div class="bg-gray-100 p-4 rounded-lg">
+                                <h4 class="font-semibold text-bronze-green mb-2">进攻表现</h4>
+                                <ul class="list-disc list-inside text-gray-700 text-sm space-y-1">
+                                    <li>总进球数: 9 (不含点球大战)</li>
+                                    <li>场均进球: 1.29</li>
+                                    <li>总射门次数: 97 (场均 13.86)</li>
+                                    <li>射正次数: 46 (场均 6.57)</li>
+                                    <li>射正率: 47.42%</li>
+                                    <li>把握机会能力: (待补充具体数据或分析)</li>
+                                </ul>
+                            </div>
+                            <div class="bg-gray-100 p-4 rounded-lg">
+                                <h4 class="font-semibold text-bronze-green mb-2">防守表现</h4>
+                                <ul class="list-disc list-inside text-gray-700 text-sm space-y-1">
+                                    <li>总失球数: 5</li>
+                                    <li>场均失球: 0.71</li>
+                                    <li>零封场次: 2</li>
+                                    <li>总扑救次数 (林涛): 35</li>
+                                    <li>场均抢断: (待补充)</li>
+                                    <li>场均拦截: (待补充)</li>
+                                </ul>
+                            </div>
+                            <div class="bg-gray-100 p-4 rounded-lg md:col-span-2">
+                                <h4 class="font-semibold text-bronze-green mb-2">控球与传球</h4>
+                                <ul class="list-disc list-inside text-gray-700 text-sm space-y-1">
+                                    <li>场均控球率: (待补充具体数据或范围, 如 45%-55% 根据对手调整)</li>
+                                    <li>总传球次数: (待补充)</li>
+                                    <li>传球成功率: (待补充, 如 85%+)</li>
+                                    <li>关键传球次数: (待补充, 张华领衔)</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 mt-6 text-sm italic">注：部分详细数据（如控球率、传球细节）为基于赛况的合理预估，旨在提供分析框架。实际比赛数据更为复杂。</p>
+                        <!-- Placeholder for potential charts -->
+                        <div class="bg-gray-200 h-48 mt-6 flex items-center justify-center text-gray-500 rounded-lg italic">
+                            占位符: 球队数据可视化图表 (例如：进球分布图、控球率变化图) 将在此呈现。
+                        </div>
+                    </div>
+
+                    <!-- Player Individual Statistics -->
+                     <div class="bg-white rounded-xl shadow-lg p-8 mb-10 border border-gold">
+                        <h3 class="text-2xl font-bold mb-6 text-china-red">球员个人数据排行榜 (部分关键数据)</h3>
+                        <div id="player-detailed-stats" class="overflow-x-auto">
+                            <table class="min-w-full bg-white">
+                                <thead class="bg-bronze-green text-white text-sm">
+                                    <tr>
+                                        <th class="text-left py-3 px-4 uppercase font-semibold">球员</th>
+                                        <th class="text-center py-3 px-4 uppercase font-semibold">位置</th>
+                                        <th class="text-center py-3 px-4 uppercase font-semibold">出场</th>
+                                        <th class="text-center py-3 px-4 uppercase font-semibold">进球</th>
+                                        <th class="text-center py-3 px-4 uppercase font-semibold">助攻</th>
+                                        <th class="text-center py-3 px-4 uppercase font-semibold">关键传球</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="text-gray-700 text-sm">
+                                    <!-- Data dynamically populated by script.js based on teamData.json or use placeholders -->
+                                    <tr><td class="py-3 px-4 border-b border-gray-200">李明</td><td class="text-center py-3 px-4 border-b border-gray-200">前锋</td><td class="text-center py-3 px-4 border-b border-gray-200">7</td><td class="text-center py-3 px-4 border-b border-gray-200 font-bold text-gold">5 (金靴)</td><td class="text-center py-3 px-4 border-b border-gray-200">2</td><td class="text-center py-3 px-4 border-b border-gray-200"> (待补充)</td></tr>
+                                    <tr><td class="py-3 px-4 border-b border-gray-200">张华</td><td class="text-center py-3 px-4 border-b border-gray-200">中场</td><td class="text-center py-3 px-4 border-b border-gray-200">7</td><td class="text-center py-3 px-4 border-b border-gray-200">1</td><td class="text-center py-3 px-4 border-b border-gray-200 font-bold text-gold">4</td><td class="text-center py-3 px-4 border-b border-gray-200">28</td></tr>
+                                    <tr><td class="py-3 px-4 border-b border-gray-200">侯宇辰</td><td class="text-center py-3 px-4 border-b border-gray-200">中场</td><td class="text-center py-3 px-4 border-b border-gray-200">7</td><td class="text-center py-3 px-4 border-b border-gray-200">2</td><td class="text-center py-3 px-4 border-b border-gray-200">1</td><td class="text-center py-3 px-4 border-b border-gray-200"> (待补充)</td></tr>
+                                    <tr><td class="py-3 px-4 border-b border-gray-200">秦昊</td><td class="text-center py-3 px-4 border-b border-gray-200">边锋</td><td class="text-center py-3 px-4 border-b border-gray-200">6</td><td class="text-center py-3 px-4 border-b border-gray-200">1</td><td class="text-center py-3 px-4 border-b border-gray-200">3</td><td class="text-center py-3 px-4 border-b border-gray-200">12</td></tr>
+                                     <tr><td class="py-3 px-4 border-b border-gray-200">王磊</td><td class="text-center py-3 px-4 border-b border-gray-200">中后卫</td><td class="text-center py-3 px-4 border-b border-gray-200">7</td><td class="text-center py-3 px-4 border-b border-gray-200">1</td><td class="text-center py-3 px-4 border-b border-gray-200">0</td><td class="text-center py-3 px-4 border-b border-gray-200"> (待补充)</td></tr>
+                                    <tr><td class="py-3 px-4 border-b border-gray-200">林涛</td><td class="text-center py-3 px-4 border-b border-gray-200">门将</td><td class="text-center py-3 px-4 border-b border-gray-200">7</td><td class="text-center py-3 px-4 border-b border-gray-200">-</td><td class="text-center py-3 px-4 border-b border-gray-200">-</td><td class="text-center py-3 px-4 border-b border-gray-200 font-bold text-gold">35扑救 (金手套)</td></tr>
+                                    <!-- More player rows -->
+                                </tbody>
+                            </table>
+                        </div>
+                        <p class="text-gray-600 mt-4 text-sm italic">详细球员数据（如跑动距离、抢断拦截、传球成功率等）请参考 <a href="team_roster.html" class="text-china-red hover:underline">球队阵容</a> 页面各球员档案。</p>
+                    </div>
+
+                     <!-- Tactical Evolution Analysis -->
+                      <div class="bg-white rounded-xl shadow-lg p-8 border border-gold">
+                        <h3 class="text-2xl font-bold mb-6 text-china-red">战术演变与深度分析</h3>
+                         <div id="tactical-analysis-content">
+                            <p class="text-gray-700 mb-4 leading-relaxed">主教练亚历山大·诺瓦克在本届世界杯展现了卓越的战术智慧。中国队的战术体系并非一成不变，而是根据对手特点和比赛阶段进行了灵活调整：</p>
+                            <ul class="list-disc list-inside text-gray-700 mb-4 space-y-2 pl-4">
+                                <li><strong>小组赛阶段：</strong> 初期以稳固防守、快速反击为主，对阵挪威和牙买加时展现了高效的攻防转换。对阵哥伦比亚的关键战役，则在落后情况下加强了中场控制与远射尝试。</li>
+                                <li><strong>淘汰赛对阵德国：</strong> 采用了经典的4-5-1（或4-1-4-1）体系，中场密集布防，限制德国队的渗透，同时利用定位球和快速反击制造威胁。</li>
+                                <li><strong>对阵克罗地亚：</strong> 针对其强大的中场控制力，诺瓦克强化了边路突击，利用秦昊的速度撕开缺口，并以坚韧的整体防守应对。</li>
+                                <li><strong>对阵法国：</strong> 在先失一球的不利局面下，下半场果断变阵为更具攻击性的4-3-3，加强前场压迫，最终逆转取胜。</li>
+                                <li><strong>决赛对阵阿根廷：</strong> 制定了严密的盯人与区域结合防守策略，有效限制了阿根廷核心球员的发挥，同时进攻端坚决执行快速简洁的配合，把握机会能力极强。</li>
+                            </ul>
+                            <p class="text-gray-700 mb-4 leading-relaxed">诺瓦克的战术核心在于“平衡”与“变化”：在稳固防守的基础上追求高效进攻，并能根据场上局势迅速做出有效调整。球员们强大的战术执行力也是成功的关键。</p>
+                            <!-- Placeholder for tactical diagrams/videos -->
+                            <div class="bg-gray-200 h-64 mt-6 flex items-center justify-center text-gray-500 rounded-lg italic">
+                                占位符: 关键比赛战术图解、阵型变化示意图或视频分析片段将在此呈现。
+                            </div>
+                        </div>
+                         <p class="text-gray-600 mt-4 text-sm italic">更详细的战术复盘和专家解读，敬请关注后续更新。</p>
+                    </div>
+                </div>
+                 <div class="absolute inset-0 w-full h-full opacity-10 bg-pattern z-0"></div>
+            </section>
+        </main>
+
+        <footer class="bg-dark-black text-white py-10" id="footer-container"></footer>
+     </div>
+
+    <script src="components/navigation.js"></script>
+    <script src="components/header.js"></script>
+    <script src="components/footer.js"></script>
+     <script src="script.js"></script>
+     <script>
+        document.addEventListener('DOMContentLoaded', () => {
+          // Components init is handled by script.js general DOMContentLoaded listener
+        });
+     </script>
+</body>
+</html>

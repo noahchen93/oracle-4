@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="逐梦冠军：中国足球世界之巅 - 球迷之声，分享您的世界杯记忆与祝福，票选最佳进球。">
+    <meta name="keywords" content="中国足球, 世界杯冠军, 球迷社区, 球迷回忆, 最佳进球投票, 互动">
+    <title>球迷之声 - 逐梦冠军</title>
+     <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'china-red': '#CD0000',
+                        'gold': '#FFD700',
+                        'bronze-green': '#2C5545', 
+                        'dark-black': '#1C1C1C',
+                        'ivory-white': '#FFFFF0',
+                        'bronze': '#A67B5B',
+                        'jade-green': '#00A86B',
+                        'turquoise': '#40E0D0',
+                        'dark-bronze': '#613f32',
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans SC"', 'sans-serif'],
+                    },
+                     backgroundImage: {
+                        'pattern': "url('images/patterns/shang_pattern_subtle.svg')", 
+                        'soccer-pattern': "url('images/patterns/soccer_pattern_subtle.svg')", 
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="styles.css">
+     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-ivory-white font-sans text-dark-black">
+     <div class="min-h-screen flex flex-col">
+        <header class="bg-dark-black shadow-md fixed w-full z-50" id="header-container"></header>
+
+        <main class="flex-grow mt-16" id="main-content">
+            <section class="fan-voice-section py-12 bg-ivory-white/50 relative overflow-hidden">
+                <div class="container mx-auto px-4 max-w-4xl relative z-10">
+                    <h2 class="text-4xl md:text-5xl font-bold mb-12 text-china-red text-center section-title-shang">球迷之声：我们的世界杯</h2>
+
+                    <!-- Best Goal Voting Placeholder -->
+                    <div id="voting" class="bg-white rounded-xl shadow-lg p-8 mb-12 border border-gold">
+                        <h3 class="text-2xl font-bold mb-6 text-bronze-green">票选世界杯最佳进球</h3>
+                        <p class="text-gray-700 mb-4">中国队在本届世界杯的征程中，诞生了无数激动人心的进球。哪一个瞬间最让您热血沸腾？请投下您宝贵的一票，选出您心中的“最佳进球”！</p>
+                        <!-- Placeholder for video/GIFs and voting options -->
+                        <div class="bg-gray-200 h-64 flex items-center justify-center text-gray-500 rounded-lg italic my-6">
+                            占位符: 候选最佳进球（如李明决赛世界波、侯宇辰半决赛绝杀等）的视频集锦/GIF及投票选项将在此呈现。
+                        </div>
+                         <div class="text-center mt-6">
+                            <button class="px-6 py-3 bg-china-red text-white rounded-full font-semibold hover:bg-red-700 transition duration-300 disabled:opacity-50 cursor-not-allowed" disabled>
+                                投票 (功能开发中)
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Fan Memories Sharing Section -->
+                    <div id="memories" class="bg-white rounded-xl shadow-lg p-8 border border-gold">
+                        <h3 class="text-2xl font-bold mb-6 text-bronze-green">我的世界杯记忆分享</h3>
+                        <p class="text-gray-700 mb-6">从预选赛的每一次呐喊，到决赛夺冠的狂喜泪水，每一个瞬间都值得铭记。在这里，分享您与中国足球一同经历的2026世界杯故事：您在哪里观看的关键比赛？和谁一同见证了历史？最想对英雄的中国队说些什么？您的故事，是“逐梦冠军”传奇中不可或缺的一部分。</p>
+                        
+                        <form id="memory-form">
+                            <div class="mb-6">
+                                <label for="memory-name" class="block text-gray-700 font-bold mb-2">您的昵称:</label>
+                                <input type="text" id="memory-name" name="memory-name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-gold text-dark-black" placeholder="英雄球迷">
+                            </div>
+                            <div class="mb-6">
+                                <label for="memory-text" class="block text-gray-700 font-bold mb-2">分享您的世界杯记忆 (300字以内):</label>
+                                <textarea id="memory-text" name="memory-text" rows="6" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-gold text-dark-black" placeholder="例如：决赛那天，我和全家一起在客厅见证了历史，当李明打入第二球时，我跳了起来，眼泪止不住地流..."></textarea>
+                            </div>
+                            <div class="mb-6">
+                                <label for="memory-image" class="block text-gray-700 font-bold mb-2">上传相关图片 (可选, 小于2MB):</label>
+                                <input type="file" id="memory-image" name="memory-image" accept="image/jpeg, image/png, image/gif" class="w-full text-gray-700 file:mr-4 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-sm file:font-semibold file:bg-gold/50 file:text-bronze-green hover:file:bg-gold/80">
+                                 <p class="text-xs text-gray-500 mt-1">支持图片格式: JPG, PNG, GIF. 最大2MB。</p>
+                            </div>
+                            <div class="text-center">
+                                <button type="submit" class="px-6 py-3 bg-china-red text-white rounded-full font-semibold hover:bg-red-700 transition duration-300 disabled:opacity-50 cursor-not-allowed" disabled>
+                                    提交分享 (功能开发中)
+                                </button>
+                            </div>
+                        </form>
+
+                        <!-- Placeholder for displayed memories -->
+                        <div class="mt-12 border-t border-gray-200 pt-8">
+                            <h4 class="text-xl font-bold mb-6 text-bronze-green text-center">球迷分享精选</h4>
+                            <div class="space-y-6">
+                                <div class="bg-gray-100 p-6 rounded-lg border border-gray-200 shadow-sm">
+                                    <p class="text-gray-800 italic mb-3">"决赛那天，我和我爸两个大老爷们儿在酒吧里哭得稀里哗啦！几代人的梦想啊！感谢中国队，感谢诺瓦克教练！我们是冠军！"</p>
+                                    <p class="text-sm text-gray-600 font-semibold">- 球迷“龙之传人”</p>
+                                </div>
+                                 <div class="bg-gray-100 p-6 rounded-lg border border-gray-200 shadow-sm">
+                                    <p class="text-gray-800 italic mb-3">"侯宇辰半决赛那个绝杀，我直接从沙发上跳了起来，把天花板都快顶破了！那一刻，我感觉整个小区都沸腾了！太牛了！"</p>
+                                    <p class="text-sm text-gray-600 font-semibold">- 球迷“铁杆小杨”</p>
+                                </div>
+                                <div class="text-center text-gray-500 italic py-4">更多球迷的精彩分享将在此呈现...</div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                 <div class="absolute inset-0 w-full h-full opacity-10 bg-soccer-pattern z-0"></div>
+            </section>
+        </main>
+
+        <footer class="bg-dark-black text-white py-10" id="footer-container"></footer>
+     </div>
+
+    <script src="components/navigation.js"></script>
+    <script src="components/header.js"></script>
+    <script src="components/footer.js"></script>
+     <script src="script.js"></script>
+     <script>
+        document.addEventListener('DOMContentLoaded', () => {
+          // Components init is handled by script.js general DOMContentLoaded listener
+        });
+     </script>
+</body>
+</html>

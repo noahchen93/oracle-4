@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="逐梦冠军：中国足球世界之巅 - 精彩回顾，重温世界杯夺冠路上的每一个高光时刻、关键进球和神级扑救。">
+    <meta name="keywords" content="中国足球, 世界杯冠军, 精彩集锦, 进球视频, 比赛回顾, 高光时刻">
+    <title>精彩回顾 - 逐梦冠军</title>
+     <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'china-red': '#CD0000',
+                        'gold': '#FFD700',
+                        'bronze-green': '#2C5545', 
+                        'dark-black': '#1C1C1C',
+                        'ivory-white': '#FFFFF0',
+                        'bronze': '#A67B5B',
+                        'jade-green': '#00A86B',
+                        'turquoise': '#40E0D0',
+                        'dark-bronze': '#613f32',
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans SC"', 'sans-serif'],
+                    },
+                     backgroundImage: {
+                        'pattern': "url('images/patterns/shang_pattern_subtle.svg')", 
+                        'soccer-pattern': "url('images/patterns/soccer_pattern_subtle.svg')", 
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="styles.css">
+     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-ivory-white font-sans text-dark-black">
+     <div class="min-h-screen flex flex-col">
+        <header class="bg-dark-black shadow-md fixed w-full z-50" id="header-container"></header>
+
+        <main class="flex-grow mt-16" id="main-content">
+           <!-- Content for Highlights will be injected or built here by script.js -->
+        </main>
+
+        <footer class="bg-dark-black text-white py-10" id="footer-container"></footer>
+     </div>
+
+    <script src="components/navigation.js"></script>
+    <script src="components/header.js"></script>
+    <script src="components/footer.js"></script>
+     <script src="script.js"></script>
+     <script>
+        document.addEventListener('DOMContentLoaded', () => {
+         // Components init is handled by script.js general DOMContentLoaded listener
+        });
+     </script>
+</body>
+</html>
